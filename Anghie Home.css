@@ -1,0 +1,302 @@
+body{
+	background-color:#9e9e9e;
+}
+
+.hed{
+	background-color:#9e9e9e;
+}
+
+
+
+nav{
+	display:flex;
+	justify-content:center;
+	background:black;
+	top:0;
+	width:100%;
+}
+
+nav a{
+	color:white;
+	background-color:black;
+	border:none;
+	padding:14px 20px;		
+	text-decoration:none;
+	transition:0.3s;
+}
+nav a:hover{
+	  background:black;   
+	 text-shadow:0 0 10px white
+}
+
+footer{
+
+	background:black;
+	color:white;
+	padding: 0.5px;
+	text-align:left;
+}
+
+.icon{
+	margin:30px;
+	text-align:right;
+}
+
+.Res{
+	text-align:center;
+}
+
+
+header{
+	background:#D3D3D3;
+	padding:0.5px;
+}
+
+
+.welcome{
+
+	font-family:Roboto;
+	text-align:justify;
+}
+
+
+
+
+
+.body{
+	margin:0;
+	overflow-x:hidden;
+}
+
+.hero {
+    height: 100vh;
+    background: url('gray W 2.jpg') no-repeat center center/cover;
+    position:fixed;
+}
+
+
+.slider {
+  	position: relative;
+  	width: 100%;
+  	height:auto;
+  	overflow: hidden;
+}
+
+.slide {
+  	position: relative;
+}
+
+.slide img {
+  	width: 100%;
+ 	 display: block;
+  	height:auto;
+}
+
+.btn {
+ 	position:absolute;
+  	top: 70%;
+  	left: 50%;
+ 	transform: translate(-50%, -50%);
+
+ 	 padding: 12px 30px;
+  	 background:tranceparent; 
+  	 border: 2px solid white;						
+  	 color:no;
+ 	 font-size: 18px;
+ 	 cursor: pointer;
+	text-decoration:none;
+	color:black;
+}
+
+.btn:hover {
+  	background:white;
+  	color:black;
+}
+
+
+
+
+
+
+
+product-container {
+  	display: flex;
+  	padding-bottom:0;
+  	gap: 20px;
+ 	 height:auto;
+ 	 justify-content:center;
+  	flex-wrap:wrap;
+  	aligh-items:flex-start;
+}
+
+.product-box {
+  	width: 250px; 
+  	margin-bottom:10px; 
+  	background:#f5f5f5;                             
+  	display:inline-block;
+  	padding: 15px;
+  	text-align: center;
+  	border-radius: 10px;
+}
+
+.Product-box:hover{
+ 	transform:scale(1.05);
+}
+                                                                                    
+
+.product-box img {
+  	width: 100%;
+  	height:50%;
+  	object-fit:over;
+}
+
+
+
+
+
+
+
+
+
+
+.footer{
+  background:#0d0d0d;
+  color:#fff;
+  text-align:center;
+  padding:40px 20px;
+}
+
+
+.newsletter h2{
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+
+.newsletter p{
+  color:#aaa;
+  font-size:14px;
+  margin-bottom:20px;
+}
+
+.newsletter input{
+  width:90%;
+  max-width:400px;
+  padding:12px;
+  border:1px solid #555;
+  background:transparent;
+  color:#fff;
+  margin-bottom:10px;
+}
+
+.newsletter button{
+  width:90%;
+  max-width:400px;
+  padding:12px;
+  border:1px solid #fff;
+  background:transparent;
+  color:#fff;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.newsletter button:hover{
+  background:#fff;
+  color:#000;
+}
+
+
+.footer-links{
+  margin-top:30px;
+}
+
+.link-item{
+  border-top:1px solid #333;
+  padding:15px 0;
+}
+
+.link-item h3{
+  display:flex;
+  justify-content:space-between;
+  font-size:16px;
+  cursor:pointer;
+}
+
+Social Icons
+.social-icons{
+  margin:20px 0;
+}
+
+.social-icons i{
+  margin:0 10px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+/* Payments */
+.payments img{
+  width:50px;
+  margin:5px;
+}
+
+
+.copyright{
+  color:#aaa;
+  font-size:14px;
+  margin-top:20px;
+}
+
+
+
+
+
+
+
+.social-icons a {
+  text-decoration: none;
+  margin: 10px;
+  font-size: 24px;
+  color: black;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color:white;
+  transform: scale(1.2);
+}
+
+
+
+
+
+
+
+
+.header {
+  	display: flex;
+ 	 justify-content: space-between;
+  	align-items: center;
+  	padding: 15px 30px;
+  	background: black;
+  	color: white;
+}
+
+
+.icons i {
+  	margin-left: 15px;
+  	font-size: 18px;
+ 	 cursor: pointer;
+  	transition: 0.3s;
+}
+
+.icons i:hover {
+  	color:white;
+}
+
+
+
+
+
+
+
+
+
